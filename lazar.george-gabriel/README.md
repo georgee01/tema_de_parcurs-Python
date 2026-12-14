@@ -194,4 +194,4 @@ Alte referinte (pentru bonus):
 - https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html – `capsys` in pytest
 - https://docs.python.org/3/library/tkinter.ttk.html – `ttk.Notebook`
 
-Asistent AI folosit: Claude (Anthropic). Link conversatie: **(de completat)**
+Asistent AI folosit: Claude (Anthropic). Link conversatie: https://claude.ai/share/0115729e-1838-4b09-ba84-b867c48341e4
