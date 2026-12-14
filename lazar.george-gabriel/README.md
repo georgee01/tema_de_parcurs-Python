@@ -172,7 +172,7 @@ comanda pentru rulare : py -m pytest -v
 
 Pe GitHub, solutia mea se afla in branch-ul `lazar.george-gabriel`, in folderul `lazar.george-gabriel/`, cu subfolderele `problema1/` si `problema2/`.
 
-URL repository: https://github.com/georgee01/tema_de_parcurs-Phyton/tree/lazar.george-gabriel
+URL repository: https://github.com/georgee01/tema_de_parcurs-Python/tree/lazar.george-gabriel/lazar.george-gabriel
 
 ---
 
