@@ -25,7 +25,16 @@ lazar.george-gabriel/
 ### Ce trebuie instalat
 
 1. **Python 3.8 sau mai nou** (de pe python.org). Pe Windows, la instalare se bifeaza „Add Python to PATH”. `tkinter` vine inclus cu Python pe Windows; pe Linux se instaleaza separat (`sudo apt install python3-tk`).
-2. **Modulele externe** `pandas`, `matplotlib` si `pytest`. Din folderul `lazar.george-gabriel` se ruleaza:
+2. **Mediul virtual (venv)**. Un mediu virtual este un folder separat pentru proiect, cu propriul Python si propriile module, astfel incat modulele instalate pentru tema sa nu se amestece cu restul calculatorului. Din folderul `lazar.george-gabriel` se ruleaza in cmd:
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+Prima comanda creeaza mediul virtual in folderul `.venv`, iar a doua il activeaza (la inceputul liniei apare `(.venv)`). La rularile urmatoare este suficienta doar comanda de activare.
+
+3. **Modulele externe** `pandas`, `matplotlib` si `pytest`, instalate in mediul virtual activat:
 
 ```
 pip install -r requirements.txt
